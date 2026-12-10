@@ -338,7 +338,7 @@ def dockerfile_cuebot(
             AssetKey([*ASSET_HEADER["key_prefix"], "compose_opencue_base"]),
         ),
     },
-    # retry_policy=build_docker_image_retry_policy,
+    retry_policy=build_docker_image_retry_policy,
 )
 def build_docker_image_cuebot(
     context: AssetExecutionContext,
@@ -732,7 +732,7 @@ def dockerfile_flyway(
             AssetKey([*ASSET_HEADER["key_prefix"], "compose_opencue_base"]),
         ),
     },
-    # retry_policy=build_docker_image_retry_policy,
+    retry_policy=build_docker_image_retry_policy,
 )
 def build_docker_image_flyway(
     context: AssetExecutionContext,
@@ -1809,7 +1809,7 @@ def dockerfile_rqd(
             AssetKey([*ASSET_HEADER["key_prefix"], "compose_opencue_base"]),
         ),
     },
-    # retry_policy=build_docker_image_retry_policy,
+    retry_policy=build_docker_image_retry_policy,
 )
 def build_docker_image_rqd(
     context: AssetExecutionContext,
@@ -2183,7 +2183,7 @@ def dockerfile_rest_gateway(
             AssetKey([*ASSET_HEADER["key_prefix"], "compose_opencue_base"]),
         ),
     },
-    # retry_policy=build_docker_image_retry_policy,
+    retry_policy=build_docker_image_retry_policy,
 )
 def build_docker_image_rest_gateway(
     context: AssetExecutionContext,
@@ -2541,7 +2541,7 @@ def dockerfile_cueweb(
             AssetKey([*ASSET_HEADER["key_prefix"], "compose_opencue_base"]),
         ),
     },
-    # retry_policy=build_docker_image_retry_policy,
+    retry_policy=build_docker_image_retry_policy,
 )
 def build_docker_image_cueweb(
     context: AssetExecutionContext,
